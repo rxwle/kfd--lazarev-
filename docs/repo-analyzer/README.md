@@ -4,9 +4,9 @@
 
 ## Ссылки на коммиты и CI
 
-- [Монолит]()
-- [Модули]()
-- [Успешный прогон CI для ветки hw/repo-analyzer]()
+- [Монолит](https://github.com/rxwle/kfd--lazarev-/commit/1b4d28ea7fdc3fadbffcbae3a383ffe09a4b2e62)
+- [Модули](https://github.com/rxwle/kfd--lazarev-/commit/9542d2c2827d65aa4ca6a817f0a137ce5c7ac183)
+- [Успешный прогон CI для ветки hw/repo-analyzer](https://github.com/rxwle/kfd--lazarev-/actions/runs/45827640200)
 
 ## Запуск
 
