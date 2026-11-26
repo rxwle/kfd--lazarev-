@@ -33,7 +33,7 @@ object RepoAnalyzer {
                 ExtensionStat(
                     extension = ext,
                     files = group.size,
-                    lines = group.sumOf { it.lines },
+                    lines = group.map { it.lines }.sum(),
                 )
             }
             .sortedBy { it.extension }
