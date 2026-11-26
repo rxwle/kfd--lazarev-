@@ -1,4 +1,4 @@
-package analyzer
+package analyzer.core
 
 fun format(result: AnalysisResult): String = buildString {
     result.byExtension.forEach { stat ->

@@ -13,7 +13,7 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "kfd-engineering-loop"
-include("app", "analyzer")
+include("app", "core", "cli")
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "0.8.0"
 }

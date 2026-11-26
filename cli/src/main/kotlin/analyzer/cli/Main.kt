@@ -1,4 +1,7 @@
-package analyzer
+package analyzer.cli
+
+import analyzer.core.RepoAnalyzer
+import analyzer.core.format
 import java.io.File
 import kotlin.system.exitProcess
 

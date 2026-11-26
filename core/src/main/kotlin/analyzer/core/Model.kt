@@ -1,4 +1,4 @@
-package analyzer
+package analyzer.core
 
 data class ExtensionStat(
     val extension: String,
